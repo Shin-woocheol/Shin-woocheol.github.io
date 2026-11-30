@@ -6,8 +6,7 @@ cv:
   image: ""
   summary: >
     I am broadly interested in building generative policies for sequential decision-making toward human-desired goals in the real world.
-    My current research focuses on steering large generative models, especially diffusion and flow-based models, toward desired outputs
-    using reinforcement learning and reward-guided optimization.
+    My current research focuses on aligning generative models toward desired outputs using reinforcement learning or reward-guided optimization.
 
   social_networks:
     - network: GitHub
@@ -38,12 +37,11 @@ cv:
         start_date: 2019-02
         end_date: 2025-02
 
-    Research Experience:
+    Research Experiences:
       - company: System Intelligence Lab, KAIST
-        position: Undergraduate Research Intern
         location: Daejeon, South Korea
         start_date: 2024-10
-        end_date: 2025-02
+        end_date: Present
         summary: "Advisor: Prof. Jinkyoo Park. Focus: Generative model alignment, Diffusion/Flow models, Reinforcement learning."
 
       - company: Data Mining Lab, UNIST
@@ -51,37 +49,53 @@ cv:
         location: Ulsan, South Korea
         start_date: 2022-12
         end_date: 2024-06
-        summary: "Advisor: Prof. Junghoon Kim. Focus: Network stability, Cohesive subgraph discovery."
+        summary: "Advisor: Prof. Junghoon Kim. Focus: Cohesive subgraph discovery, Graph algorithm design, Computational complexity analysis."
 
     Industrial Projects:
-      - company: Collaborative Project with ETRI
+      - company: Collaborative Project, ETRI
         position: Researcher
         start_date: 2025-02
         end_date: Present
         summary: "Topic: Reinforcement Learning-based Job Scheduling Policy Learning"
 
-    Teaching Experience:
+    Teaching Experiences:
       - company: KAIST
         position: Teaching Assistant
         start_date: 2025-09
         end_date: 2025-12
         summary: "IE437: Data-Driven Decision Making and Control"
 
+      - company: NAVER CONNECT 1784 School Revolution Program, NAVER
+        position: Instructor
+        start_date: 2022-12
+        end_date: 2023-02
+        summary: Teaching AI, SW, and Autonomous Vehicles
+
+      - company: ARAMCO Coding School, ARAMCO
+        position: Instructor
+        start_date: 2022-08
+        end_date: 2022-11
+        summary: Teaching Programming, iOS app development
+
+      - company: Education Donation Activities by University Students, KOFAC
+        position: Instructor
+        start_date: 2019-05
+        end_date: 2019-07
+        summary: Teaching Programming
+
     Preprints:
-      - title: "[P2] Noise-Space Reward Alignment for Few-Step Generative Models"
+      - title: "[P2] NPO: Noise-Space Reward Alignment for Few-Step Generative Models"
         authors:
           - "Woocheol Shin, Taeyoung Yun, Jiwon Sung, Hyeongyu Kang, Jeongmin Park, Jaewoo Lee, Kyuil Sim, Dohyun Kim, Yutong He, Jinkyoo Park"
         publisher: arXiv
-        releaseDate: 2026
 
       - title: "[P1] FestDPO: Few-step Generator Alignment with Direct Preference Optimization"
         authors:
           - "Jaewoo Lee, Kyuil Sim, Hyeongyu Kang, Kanghoon Lee, Woocheol Shin, Jinkyoo Park"
         publisher: arXiv
-        releaseDate: 2026
 
     Publications:
-      - title: "[C5] Automated Kernel Discovery Towards Understanding High-dimensional Bayesian Optimization"
+      - title: "[C5] Language Model-Driven Kernel Discovery for High-Dimensional Bayesian Optimization"
         authors:
           - "Taeyoung Yun, Woocheol Shin, Inhyuck Song, Jaewoo Lee, Jinkyoo Park"
         publisher: NeurIPS 2026
@@ -125,17 +139,17 @@ cv:
       - title: Excellence Award, ISE & GSDS Research Day Poster Competition
         awarder: KAIST
         date: 2026-11
-        summary: "For the poster: Noise-Space Reward Alignment for Few-Step Generative Models"
+        summary: "For the paper: NPO: Noise-Space Reward Alignment for Few-Step Generative Models"
 
       - title: Excellence Award, ISE & GSDS Research Day Poster Competition
         awarder: KAIST
         date: 2025-11
-        summary: "For the poster: Diffusion Finetuning via Reparameterized Policy Gradient of the Soft Q-function"
+        summary: "For the paper: Diffusion Finetuning via Reparameterized Policy Gradient of the Soft Q-function"
 
       - title: Dean's List
         awarder: UNIST CSE
         date: 2024-09
-        summary: Awarded to top 4 students out of 224
+        summary: Honor for Top 2% Students
 
       - title: Superior Semester Grades
         awarder: UNIST
@@ -144,62 +158,46 @@ cv:
 
     Scholarships:
       - title: "Master's Excellence Scholarship in Science & Engineering"
-        awarder: Korea Student Aid Foundation
-        date: 2026
+        awarder: KOSAF
+        date: 2026-02
+        summary: "Stipend scholarship (Feb. 2026 – Feb. 2027)"
 
       - title: KAIST Scholarship
         awarder: KAIST
-        summary: Whole semesters
+        date: 2025-02
+        summary: "Full-tuition scholarship (Feb. 2025 – Feb. 2027)"
 
       - title: Academic Performance Scholarship
         awarder: UNIST
-        summary: Whole semesters
+        date: 2019-02
+        summary: "Full-tuition scholarship (Feb. 2019 – Feb. 2025)"
 
     Patent:
       - title: "Data Analysis System and Method for Detecting Cohesive Subgraph in Hypergraphs"
         date: 2025-08
-        summary: "Korean Patent Application No. 10-2025-0107601. Applicants: UNIST; Industry-Academic Cooperation Foundation, Kongju National University. Inventors: Junghoon Kim, Hyewon Kim, Woocheol Shin, Dahee Kim, Hyunji Jeong."
+        summary: "Korean Patent Application No. 10-2025-0107601"
 
-    Projects:
-      - name: "UIRP, UNIST (Undergraduate Interdisciplinary Research Project)"
-        summary: "Topic: Generalised Anchoring Methods for Maximising User Engagement in Complex Social Networks"
-        start_date: 2024-03
-        end_date: 2024-05
+    #    Projects:
+    #      - name: "UIRP, UNIST (Undergraduate Interdisciplinary Research Project)"
+    #        summary: "Topic: Generalised Anchoring Methods for Maximising User Engagement in Complex Social Networks"
+    #        start_date: 2024-03
+    #        end_date: 2024-05
 
-      - name: Creative Independent Project, UNIST AIGS
-        summary: "Topic: A Budget Minimisation to Reinforcing Social Engagement"
-        start_date: 2023-10
-        end_date: 2024-05
+    #      - name: Creative Independent Project, UNIST AIGS
+    #        summary: "Topic: A Budget Minimisation to Reinforcing Social Engagement"
+    #        start_date: 2023-10
+    #        end_date: 2024-05
 
-      - name: "AICP, UNIST (UNIST AI Challengers Program)"
-        summary: "Topic: Bipartite Cohesive Subgraph Discovery in Networks"
-        start_date: 2023-04
-        end_date: 2023-12
+    #      - name: "AICP, UNIST (UNIST AI Challengers Program)"
+    #        summary: "Topic: Bipartite Cohesive Subgraph Discovery in Networks"
+    #        start_date: 2023-04
+    #        end_date: 2023-12
 
     Academic Services:
       - company: Reviewer
         start_date: 2026
         end_date: 2026
         summary: ICML, ICLR
-
-    Other Experiences:
-      - company: NAVER CONNECT 1784 School Revolution Program, NAVER
-        position: Instructor
-        start_date: 2022-12
-        end_date: 2023-02
-        summary: Teaching AI, SW, and Autonomous Vehicles
-
-      - company: ARAMCO Coding School, ARAMCO
-        position: Instructor
-        start_date: 2022-08
-        end_date: 2022-11
-        summary: Teaching Programming, iOS app development
-
-      - company: Education Donation Activities by University Students, KOFAC
-        position: Instructor
-        start_date: 2019-05
-        end_date: 2019-07
-        summary: Teaching Programming
 
     References:
       - name: Prof. Jinkyoo Park

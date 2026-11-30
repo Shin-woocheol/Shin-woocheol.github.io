@@ -31,6 +31,13 @@
     text-align: right;
   }
 
+  // the first year right under a section heading needs no divider; later years keep theirs
+  h2.bibliography-section + h2.bibliography {
+    border-top: none;
+    padding-top: 0;
+    margin-top: 0;
+  }
+
   ol.bibliography {
     list-style: none;
     padding: 0;

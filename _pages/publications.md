@@ -9,6 +9,8 @@ nav_order: 2
 
 <!-- _pages/publications.md -->
 
+<p class="bib-legend"><sup>*</sup>Equal contribution, <sup>†</sup>Co-corresponding authors</p>
+
 <!-- Bibsearch Feature -->
 
 {% include bib_search.liquid %}
