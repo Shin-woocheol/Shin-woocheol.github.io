@@ -74,6 +74,25 @@ ul.task-list input[type="checkbox"] {
   margin-left: 1rem;
 }
 
+// address line under the photo, in body text rather than the theme's monospace
+.profile .more-info {
+  margin-top: 0.6rem;
+  font-family: inherit;
+  text-align: center;
+}
+
+.profile .profile-social {
+  margin-top: 0.6rem;
+
+  .contact-icons {
+    font-size: 1.7rem;
+
+    a {
+      margin: 0 0.15rem;
+    }
+  }
+}
+
 .profile.float-left {
   margin-right: 1rem;
 }

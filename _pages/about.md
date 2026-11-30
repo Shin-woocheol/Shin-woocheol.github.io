@@ -8,7 +8,8 @@ profile:
   align: right
   image: prof_pic_new.jpg
   image_circular: false
-  more_info:
+  more_info: >
+    <p>woofe [at] kaist [dot] ac [dot] kr</p>
 
 selected_papers: true
 social: true
