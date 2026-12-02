@@ -26,6 +26,7 @@ cv:
         url: https://gsds.kaist.ac.kr/
         area: Data Science
         studyType: M.S., Graduate School of Data Science
+        thesis: Reward Alignment for Generative Models via Reinforcement Learning
         start_date: 2025-02
         end_date: 2027-02
 
@@ -36,52 +37,6 @@ cv:
         studyType: B.S.
         start_date: 2019-02
         end_date: 2025-02
-
-    Research Experiences:
-      - company: System Intelligence Lab, KAIST
-        location: Daejeon, South Korea
-        start_date: 2024-10
-        end_date: Present
-        summary: "Advisor: Prof. Jinkyoo Park. Focus: Generative model alignment, Diffusion/Flow models, Reinforcement learning."
-
-      - company: Data Mining Lab, UNIST
-        position: Undergraduate Researcher, Seminar Organizer
-        location: Ulsan, South Korea
-        start_date: 2022-12
-        end_date: 2024-06
-        summary: "Advisor: Prof. Junghoon Kim. Focus: Cohesive subgraph discovery, Graph algorithm design, Computational complexity analysis."
-
-    Industrial Projects:
-      - company: Collaborative Project, ETRI
-        position: Researcher
-        start_date: 2025-02
-        end_date: Present
-        summary: "Topic: Reinforcement Learning-based Job Scheduling Policy Learning"
-
-    Teaching Experiences:
-      - company: KAIST
-        position: Teaching Assistant
-        start_date: 2025-09
-        end_date: 2025-12
-        summary: "IE437: Data-Driven Decision Making and Control"
-
-      - company: NAVER CONNECT 1784 School Revolution Program, NAVER
-        position: Instructor
-        start_date: 2022-12
-        end_date: 2023-02
-        summary: Teaching AI, SW, and Autonomous Vehicles
-
-      - company: ARAMCO Coding School, ARAMCO
-        position: Instructor
-        start_date: 2022-08
-        end_date: 2022-11
-        summary: Teaching Programming, iOS app development
-
-      - company: Education Donation Activities by University Students, KOFAC
-        position: Instructor
-        start_date: 2019-05
-        end_date: 2019-07
-        summary: Teaching Programming
 
     Preprints:
       - title: "[P2] NPO: Noise-Space Reward Alignment for Few-Step Generative Models"
@@ -172,6 +127,45 @@ cv:
         date: 2019-02
         summary: "Full-tuition scholarship (Feb. 2019 – Feb. 2025)"
 
+    Research Experiences:
+      - company: System Intelligence Lab, KAIST
+        location: Daejeon, South Korea
+        start_date: 2024-10
+        end_date: Present
+        summary: "Advisor: Prof. Jinkyoo Park. Focus: Generative model alignment, Diffusion/Flow models, Reinforcement learning."
+
+      - company: Data Mining Lab, UNIST
+        position: Undergraduate Researcher, Seminar Organizer
+        location: Ulsan, South Korea
+        start_date: 2022-12
+        end_date: 2024-06
+        summary: "Advisor: Prof. Junghoon Kim. Focus: Cohesive subgraph discovery, Graph algorithm design, Computational complexity analysis."
+
+    Teaching Experiences:
+      - company: KAIST
+        position: Teaching Assistant
+        start_date: 2025-09
+        end_date: 2025-12
+        summary: "IE437: Data-Driven Decision Making and Control"
+
+      - company: NAVER CONNECT 1784 School Revolution Program, NAVER
+        position: Instructor
+        start_date: 2022-12
+        end_date: 2023-02
+        summary: Teaching AI, SW, and Autonomous Vehicles
+
+      - company: ARAMCO Coding School, ARAMCO
+        position: Instructor
+        start_date: 2022-08
+        end_date: 2022-11
+        summary: Teaching Programming, iOS app development
+
+      - company: Education Donation Activities by University Students, KOFAC
+        position: Instructor
+        start_date: 2019-05
+        end_date: 2019-07
+        summary: Teaching Programming
+
     Patent:
       - title: "Data Analysis System and Method for Detecting Cohesive Subgraph in Hypergraphs"
         date: 2025-08
@@ -193,20 +187,27 @@ cv:
     #        start_date: 2023-04
     #        end_date: 2023-12
 
+    Industrial Projects:
+      - company: Collaborative Project, ETRI
+        position: Researcher
+        start_date: 2025-02
+        end_date: Present
+        summary: "Topic: Reinforcement Learning-based Job Scheduling Policy Learning"
+
     Academic Services:
       - company: Reviewer
         start_date: 2026
         end_date: 2026
         summary: ICML, ICLR
 
-    References:
-      - name: Prof. Jinkyoo Park
-        reference: >
-          Associate Professor, Department of Industrial and Systems Engineering, KAIST.<br>
-          Adjunct Associate Professor, Graduate School of Data Science and Graduate School of AI, KAIST.<br>
-          Email: [jinkyoo.park@kaist.ac.kr](mailto:jinkyoo.park@kaist.ac.kr)
+    #    References:
+    #      - name: Prof. Jinkyoo Park
+    #        reference: >
+    #          Associate Professor, Department of Industrial and Systems Engineering, KAIST.<br>
+    #          Adjunct Associate Professor, Graduate School of Data Science and Graduate School of AI, KAIST.<br>
+    #          Email: [jinkyoo.park@kaist.ac.kr](mailto:jinkyoo.park@kaist.ac.kr)
 
-      - name: Prof. Junghoon Kim
-        reference: >
-          Assistant Professor, Department of Computer Science and Engineering, UNIST.<br>
-          Email: [junghoon.kim@unist.ac.kr](mailto:junghoon.kim@unist.ac.kr)
+    #      - name: Prof. Junghoon Kim
+    #        reference: >
+    #          Assistant Professor, Department of Computer Science and Engineering, UNIST.<br>
+    #          Email: [junghoon.kim@unist.ac.kr](mailto:junghoon.kim@unist.ac.kr)
