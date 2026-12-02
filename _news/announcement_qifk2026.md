@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Selected as a winner of the [Qualcomm Innovation Fellowship Korea (QIFK)](https://www.qualcomm.com/research/university-relations/innovation-fellowship/winners)!
+<span style="color: #e60000; font-weight: bold;">Selected as a winner of the <a href="https://www.qualcomm.com/research/university-relations/innovation-fellowship/winners" style="color: inherit;">Qualcomm Innovation Fellowship Korea (QIFK)</a>!</span>

@@ -81,6 +81,25 @@ ul.task-list input[type="checkbox"] {
   text-align: center;
 }
 
+// homepage news: about four items visible, scroll for the rest
+.news .news-scroll {
+  max-height: 12.4rem;
+
+  @media (max-width: 576px) {
+    max-height: 19.9rem; // rows wrap to two lines on phones
+  }
+
+  // macOS hides overlay scrollbars until you scroll; a styled one stays visible
+  &::-webkit-scrollbar {
+    width: 6px;
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: var(--global-text-color-light);
+    border-radius: 3px;
+  }
+}
+
 .profile .profile-social {
   margin-top: 0.6rem;
 
