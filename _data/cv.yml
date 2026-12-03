@@ -5,8 +5,8 @@ cv:
   location: Daejeon, South Korea
   image: ""
   summary: >
-    I am broadly interested in building generative policies for sequential decision-making toward human-desired goals in the real world.
-    My current research focuses on aligning generative models toward desired outputs using reinforcement learning or reward-guided optimization.
+    I’m broadly interested in leveraging generative models to solve real-world problems.
+    My current research focuses on aligning generative models with downstream objectives through reinforcement learning and reward-guided optimization.
 
   social_networks:
     - network: GitHub
@@ -39,14 +39,19 @@ cv:
         end_date: 2025-02
 
     Preprints:
-      - title: "[P2] NPO: Noise-Space Reward Alignment for Few-Step Generative Models"
+      - title: "[P3] NPO: Noise-Space Reward Alignment for Few-Step Generative Models"
         authors:
           - "Woocheol Shin, Taeyoung Yun, Jiwon Sung, Hyeongyu Kang, Jeongmin Park, Jaewoo Lee, Kyuil Sim, Dohyun Kim, Yutong He, Jinkyoo Park"
         publisher: arXiv
 
-      - title: "[P1] FestDPO: Few-step Generator Alignment with Direct Preference Optimization"
+      - title: "[P2] FestDPO: Few-step Generator Alignment with Direct Preference Optimization"
         authors:
           - "Jaewoo Lee, Kyuil Sim, Hyeongyu Kang, Kanghoon Lee, Woocheol Shin, Jinkyoo Park"
+        publisher: arXiv
+
+      - title: "[P1] Noise-Space Safety Corrector for Vision-Language-Action Models"
+        authors:
+          - "Dohyun Kim, Kyungyoon Jung, Hyeongyu Kang, Taeyoung Yun, Jaewoo Lee, Kyuil Sim, Jeongmin Park, Woocheol Shin, Jinkyoo Park"
         publisher: arXiv
 
     Publications:
