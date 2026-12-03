@@ -11,10 +11,6 @@ nav_order: 2
 
 <p class="bib-legend"><sup>*</sup>Equal contribution, <sup>†</sup>Co-corresponding authors</p>
 
-<!-- Bibsearch Feature -->
-
-{% include bib_search.liquid %}
-
 <div class="publications">
 
 <h2 class="bibliography-section">Preprints</h2>
