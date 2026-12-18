@@ -39,11 +39,6 @@ cv:
         end_date: 2025-02
 
     Preprints:
-      - title: "[P3] NPO: Noise-Space Reward Alignment for Few-Step Generative Models"
-        authors:
-          - "Woocheol Shin, Taeyoung Yun, Jiwon Sung, Hyeongyu Kang, Jeongmin Park, Jaewoo Lee, Kyuil Sim, Dohyun Kim, Yutong He, Jinkyoo Park"
-        publisher: arXiv
-
       - title: "[P2] FestDPO: Few-step Generator Alignment with Direct Preference Optimization"
         authors:
           - "Jaewoo Lee, Kyuil Sim, Hyeongyu Kang, Kanghoon Lee, Woocheol Shin, Jinkyoo Park"
@@ -55,6 +50,12 @@ cv:
         publisher: arXiv
 
     Publications:
+      - title: "[C6] NPO: Noise-Space Reward Alignment for Few-Step Generative Models"
+        authors:
+          - "Woocheol Shin, Taeyoung Yun, Jiwon Sung, Hyeongyu Kang, Jeongmin Park, Jaewoo Lee, Kyuil Sim, Dohyun Kim, Yutong He, Jinkyoo Park"
+        publisher: ICLR 2027
+        releaseDate: 2027
+
       - title: "[C5] Language Model-Driven Kernel Discovery for High-Dimensional Bayesian Optimization"
         authors:
           - "Taeyoung Yun, Woocheol Shin, Inhyuck Song, Jaewoo Lee, Jinkyoo Park"
