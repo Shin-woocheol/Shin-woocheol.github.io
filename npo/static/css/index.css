@@ -13,6 +13,14 @@ body {
   color: #1f6fb4;
 }
 
+/* venue line under the title, in the same accent as "NPO" */
+.publication-venue {
+  font-family: "Google Sans", sans-serif;
+  font-size: 1.5rem;
+  color: #1f6fb4;
+  margin-top: -0.75rem;
+}
+
 .publication-authors {
   font-family: "Google Sans", sans-serif;
   margin-top: 1rem;
