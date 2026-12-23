@@ -26,7 +26,6 @@ cv:
         url: https://gsds.kaist.ac.kr/
         area: Data Science
         studyType: M.S., Graduate School of Data Science
-        thesis: Reward Alignment for Generative Models via Reinforcement Learning
         start_date: 2025-02
         end_date: 2027-02
 
@@ -37,17 +36,6 @@ cv:
         studyType: B.S.
         start_date: 2019-02
         end_date: 2025-02
-
-    Preprints:
-      - title: "[P2] FestDPO: Few-step Generator Alignment with Direct Preference Optimization"
-        authors:
-          - "Jaewoo Lee, Kyuil Sim, Hyeongyu Kang, Kanghoon Lee, Woocheol Shin, Jinkyoo Park"
-        publisher: arXiv
-
-      - title: "[P1] Noise-Space Safety Corrector for Vision-Language-Action Models"
-        authors:
-          - "Dohyun Kim, Kyungyoon Jung, Hyeongyu Kang, Taeyoung Yun, Jaewoo Lee, Kyuil Sim, Jeongmin Park, Woocheol Shin, Jinkyoo Park"
-        publisher: arXiv
 
     Publications:
       - title: "[C6] NPO: Noise-Space Reward Alignment for Few-Step Generative Models"
@@ -91,6 +79,17 @@ cv:
           - "Hyewon Kim, Woocheol Shin, Dahee Kim, Junghoon Kim, Sungsu Lim, Hyunji Jeong"
         publisher: Knowledge-Based Systems
         releaseDate: 2025
+
+    Preprints:
+      - title: "[P2] FestDPO: Few-step Generator Alignment with Direct Preference Optimization"
+        authors:
+          - "Jaewoo Lee, Kyuil Sim, Hyeongyu Kang, Kanghoon Lee, Woocheol Shin, Jinkyoo Park"
+        publisher: arXiv
+
+      - title: "[P1] Noise-Space Safety Corrector for Vision-Language-Action Models"
+        authors:
+          - "Dohyun Kim, Kyungyoon Jung, Hyeongyu Kang, Taeyoung Yun, Jaewoo Lee, Kyuil Sim, Jeongmin Park, Woocheol Shin, Jinkyoo Park"
+        publisher: arXiv
 
     Awards:
       - title: Winner, Qualcomm Innovation Fellowship Korea (QIFK) 2026
